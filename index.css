@@ -1,0 +1,158 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --error-color: #f44336;
+    --font-family: Arial, sans-serif;
+    --input-color: #ccc;
+    --text-color: rgb(98, 91, 91);
+    --text-color: #f9f9f9;
+
+}
+html{
+   font-size: 12px;
+   font-family: Arial, Helvetica, sans-serif;
+   color: var(--text-color);
+   text-align: center;
+}
+
+body{
+    background-image: url(./pexels-gabrieluizramos-19783226\ \(1\).jpg);
+    min-height: 100vh;
+    background-size: cover;
+    background-position: right;
+    overflow: hidden;
+}
+.wrapper{
+    box-sizing: border-box;
+    background-color: rgba(107, 105, 105, 0.8);
+    padding: 10px;
+    width: max(40%, 300px);
+    height: 100vh;
+    border-radius: 0 20px 20px 0;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    font-size: 3rem;
+    text-transform: uppercase;
+    font-weight: 900;
+    color: rgb(122, 84, 3);
+}
+form{
+    width: min(400px, 100%);
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+form > div {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  border: 1px solid transparent;
+}
+
+form > div > img {
+  height: 40px;
+  width: 30px;
+  background: rgb(141, 113, 54); 
+  padding: 8px;
+  border-radius: 6px;
+  object-fit: contain;
+  
+}
+
+
+form > div > input {
+  flex-grow: 1; 
+  padding: 0 3.6em;
+  min-width: 0;
+  height: 40px;
+  box-sizing: border-box;
+  border-radius: 0 10px 10px 0;
+  border: 2px solid rgb(234, 233, 230);
+  background-color: #f5f3f3;
+  transition: 150ms ease;
+}
+form input:hover{
+    border-color: rgb(206, 137, 27);
+}
+form input:focus{
+    border-color: rgb(44, 37, 25);
+    outline: none;
+}
+div:has(input:focus) > label{
+    background-color: rgb(196, 157, 28);
+}
+form input::placeholder{
+    color:rgb(189, 176, 176);
+    font-size: 1.2rem;
+    padding-left: 10px;
+}
+
+button{
+    background: rgb(121, 98, 49);
+    color: white;
+    border: none;
+    padding: 10px 23px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+button:hover{
+    background: rgb(56, 42, 20);
+}
+button:focus{
+    outline: none;
+}
+a{
+    color: rgb(240, 172, 24);
+    text-decoration: none;
+    padding: 10px 12px;
+    border-radius: 10px;
+}
+a:hover{
+    text-decoration: underline;
+}
+p{
+    margin-top: 10px;
+    font-size: 1.4rem;
+}
+/* Error state styles */
+form div.incorrect {
+  border: 2px solid red; 
+  border-radius: 2px;
+  padding: 2px;
+}
+
+form div.incorrect input {
+  background-color: #ffe6e6; /* light red */
+  border-color: red;
+}
+
+form div.incorrect img {
+  background: red; 
+  filter: brightness(0) invert(1); /* makes icon white */
+}
+
+#error-message {
+    color: red;
+}
+@media(max-width: 110px) {
+    .wrapper {
+        width:min(600px, 100%);
+        border-radius: 0;
+    }
+   
+}
+#error-message label{
+    background-color: red;
+}
+#error-message input{
+    background-color: red;
+}

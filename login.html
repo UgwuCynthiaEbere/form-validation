@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+body {
+  font-family: Arial, sans-serif;
+  background:url(./pexels-sebastian-palomino-933481-1955134.jpg);
+    background-size: cover;
+    background-position: right;
+    overflow: hidden;
+}
+
+
+form {
+  background: rgba(255, 255, 255, 0.4);
+  padding: 50px 40px;
+  border-radius: 12px;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.2);
+  width: 250px;
+  height: 300px;
+  margin: 100px auto;
+}
+
+
+form div {
+  display: flex;
+  align-items: center;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+
+
+
+form input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 14px;
+  background: transparent;
+}
+
+/* Button */
+form button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #bcd0f4;
+  color: white;
+}
+
+form button:hover {
+  background: #1a5ed9;
+}
+</style>
+</head>
+<body>
+        <form id="form">
+        <div>
+            <label for="firstname"></label>
+            <img src="./person_24dp_1F1F1F_FILL1_wght400_GRAD0_opsz24 (1).svg" alt="First Name Icon">
+            <input type="text" id="firstname" name="firstname" placeholder="First Name" >
+        </div>
+
+        <div>
+            <label for="password"></label>
+            <img src="./lock_24dp_1F1F1F_FILL1_wght400_GRAD0_opsz24.svg" alt="Password Icon">
+            <input type="password" id="password" name="password" placeholder="Password" >
+        </div>
+        <button type="submit">Login</button>
+    </form>
+    <script src="login.js"></script>
+</body>
+</html>
